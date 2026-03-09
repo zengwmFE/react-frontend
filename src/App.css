@@ -36,3 +36,23 @@
     transform: rotate(360deg);
   }
 }
+
+/* product styles */
+.product-list {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.product-card {
+  border: 1px solid #ccc;
+  padding: 1rem;
+  width: 200px;
+  border-radius: 4px;
+  text-align: left;
+}
+
+.cart {
+  margin-top: 2rem;
+}
